@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "testerwave": {
+      "type": "http",
+      "url": "https://app.testerwave.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "testerwave",
+  "displayName": "TesterWave",
+  "version": "1.0.0",
+  "description": "Find testers for your Android app's Google Play closed test. Send an app for testing, check that testers can reach it and follow its progress toward production access from a conversation, using your TesterWave account.",
+  "author": {
+    "name": "TesterWave",
+    "email": "support@testerwave.com",
+    "url": "https://testerwave.com"
+  },
+  "homepage": "https://testerwave.com/mcp",
+  "repository": "https://github.com/Zyref-Org/testerwave-claude-plugin",
+  "license": "MIT",
+  "keywords": ["android", "google-play", "closed-testing", "app-testing", "testers"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://testerwave.com/mcp",
+  "supportUrl": "https://testerwave.com/contact",
+  "privacyPolicyUrl": "https://testerwave.com/privacy",
+  "termsOfServiceUrl": "https://testerwave.com/terms"
+}
